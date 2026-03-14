@@ -1,0 +1,10 @@
+# Compiled binaries
+aes128
+aes128_mpi
+aes128_sequential
+aes128_shared
+new_aes
+seq
+
+# macOS metadata
+.DS_Store
